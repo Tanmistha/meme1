@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Epic Dancing Cat Extravaganza</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: lavender;
+            color: #333;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            text-align: center;
+            animation: pulse 3s infinite; /* Subtle background pulse */
+        }
+        @keyframes pulse {
+            0% { background-color: lavender; }
+            50% { background-color: #e6e6fa; } /* Lighter lavender */
+            100% { background-color: lavender; }
+        }
+        h1 {
+            margin-bottom: 20px;
+            color: #8a2be2;
+            animation: fadeIn 2s ease-in; /* Fade in title */
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(-20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .cat-container {
+            max-width: 300px;
+            width: 100%;
+            margin: 20px 0;
+            animation: bounce 2s infinite; /* Bounce the cat */
+        }
+        @keyframes bounce {
+            0%, 20%, 50%, 80%, 100% { transform: translateY(0); }
+            40% { transform: translateY(-10px); }
+            60% { transform: translateY(-5px); }
+        }
+        .anime-container, .f1-container {
+            max-width: 250px;
+            width: 100%;
+            margin: 10px;
+            animation: fadeIn 3s ease-in; /* Fade in extras */
+        }
+        .f1-container img {
+            animation: spinZoom 4s infinite; /* Spinning zoom for F1 car */
+        }
+        @keyframes spinZoom {
+            0% { transform: scale(1) rotate(0deg); }
+            50% { transform: scale(1.1) rotate(180deg); }
+            100% { transform: scale(1) rotate(360deg); }
+        }
+        img {
+            width: 100%;
+            height: auto;
+            border-radius: 10px;
+        }
+        p {
+            margin-top: 20px;
+            font-size: 1.2em;
+            animation: fadeIn 4s ease-in; /* Delayed fade for text */
+        }
+        .extras {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Welcome to the Epic Boisterous Party.....Yohooo!!!</h1>
+    <div class="cat-container">
+        <img src="https://tenor.com/view/cute-cats-dancing-cat-meme-gif-16173119330720949588" />
+    </div>
+    <div class="extras">
+        <div class="anime-container">
+            <img src="https://media.giphy.com/media/l0MYt5jPR6QX5pnqM/giphy.gif" alt="Anime Dancing Character" />
+            <p>Dance Groove!</p>
+        </div>
+        <div class="f1-container">
+            <img src="https://media.giphy.com/media/3o7TKsQX8YQcQH8l0Y/giphy.gif" alt="Formula 1 Racing Cartoon" />
+            <p>Motibation..........Haatt..........67!</p>
+        </div>
+    </div>
+    <p>Hey mates,DEPRESSION JAYE BHAAR MEIN.....NACHOOO!!! 🐱💃🏎️</p>
+</body>
+</html>
